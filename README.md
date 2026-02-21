@@ -15,7 +15,7 @@ Unlike typical requirement-gathering, this skill **aggressively challenges your 
 ## Install
 
 ```bash
-curl -sL https://raw.githubusercontent.com/yongjoonlee/interview-with-ryan/main/install.sh | bash
+curl -sL https://raw.githubusercontent.com/Ryan-Yongjoon-Lee/interview-with-ryan/main/install.sh | bash
 ```
 
 ## Uninstall

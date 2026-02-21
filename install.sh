@@ -3,7 +3,7 @@ set -e
 
 SKILL_NAME="interview"
 SKILL_DIR="$HOME/.claude/skills/$SKILL_NAME"
-REPO_URL="https://raw.githubusercontent.com/yongjoonlee/interview-with-ryan/main"
+REPO_URL="https://raw.githubusercontent.com/Ryan-Yongjoon-Lee/interview-with-ryan/main"
 
 echo "Installing interview-with-ryan skill..."
 
